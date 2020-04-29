@@ -1,1 +1,1 @@
-7
+I just followed the instructions from the vmware learning website. Not much room for interpretation 
